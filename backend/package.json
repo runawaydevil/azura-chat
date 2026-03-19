@@ -1,0 +1,16 @@
+{
+  "name": "skullchat-backend",
+  "version": "1.0.0",
+  "description": "WebSocket chat backend for AzuraCast public pages (SkullChat)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "private": true
+}
